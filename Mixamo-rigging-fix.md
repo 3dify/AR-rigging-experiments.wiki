@@ -13,3 +13,10 @@ ALSO
 Make sure that the front view is correct - hit 1 in Blender to see if you are looking from the front, then continue to export with these settings at the top of the export options panel
 -Z forward
 Y up
+
+
+For FBX models, follow this guide:
+
+http://blog.diabolicalgame.co.uk/2014/05/blender-to-mixamo-to-blender-to-unity.html
+
+Finding textures aren't transfering though...
