@@ -2,9 +2,9 @@ Use these exact export settings:
 
 https://community.mixamo.com/hc/en-us/articles/204227123-Blender-Mixamo-Blender-Workflow
 
-Select the model in the layer panel on the right, on the left under 'Transform' menu, set origin 'Origin to 3D Cursor'. 
+Select the model in the layer panel on the right, on the left under 'Transform' menu, set origin 'Origin to Centre of Mass'. 
 
-Both the 3D cursor and the Origin point should be between the model's feet with the model standing on the ground plane.
+The 3D cursor point should be between the model's feet with the model standing on the ground plane.
 
 Inline image 2
 
