@@ -14,7 +14,7 @@ Make sure that the front view is correct - hit 1 in Blender to see if you are lo
 -Z forward
 Y up
 
-In the new Mixamo (after Sept 2016) it seems the faces are limited to 150k. Occasionally it seemed to work with higher face count but when the face count was lower than 150k it worked first time with textures.
+In the new Mixamo (after Sept 2016) there is reference in the forums that the faces are limited to 150k. 
 
 
 For FBX models, follow this guide:
